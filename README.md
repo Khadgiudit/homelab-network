@@ -188,3 +188,7 @@ docs/
 └── learning-notes/
 
 Configuration files and sensitive information will be handled carefully.
+
+## 🔐 Security
+No passwords, private keys, Wi-Fi credentials, API tokens,
+or other sensitive information will be stored in this repository.
